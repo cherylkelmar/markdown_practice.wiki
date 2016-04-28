@@ -19,7 +19,22 @@ X-Developer-Id: ****
 Authorization: Bearer ****
 X-Api-Key: ****
 ```
+###Response (User Found)
 
-
-
+```
+{
+  "data": {
+    "firstName": "Example",
+    "lastName": "Patient",
+    "email": "patient@example.com",
+    "dob": "1981-12-10T01:01:01Z",
+    "address": "121 W Lexington Dr, Glendale, CA 91203",
+    "countryId": 1,
+    "timeZoneId": 83,
+    "mobileNumberWithCountryCode": "+1-555-555-1212",
+    "gender": "M"
+  },
+  "success": true
+}
+```
 [get started](http://www.missionridgeconsulting.com)
