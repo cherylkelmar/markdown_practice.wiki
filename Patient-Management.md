@@ -4,4 +4,7 @@ There are many things you can do with patients and the below calls should cover 
 
 Before creating a patient or trying to manipulate a patient, it is very helpful to verify that they aren't already in the system. We identify accounts based on the e-mail address they use for login.
 
-To use this endpoint, make a get request to [get started](http://www.missionridgeconsulting.com)
+To use this endpoint, make a get request to v2/admin/patients 
+
+
+[get started](http://www.missionridgeconsulting.com)
