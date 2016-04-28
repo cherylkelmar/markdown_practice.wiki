@@ -4,4 +4,4 @@ For partners, the Virtual Care Management (VCM) system offers an API interface t
 
 If you're not currently part of the partner program, contact SnapMD for details of how to join.
 
-If you're ready, go ahead and [Jon's website](http://www.missionridgeconsulting.com)
+If you're ready, go ahead and [get started](http://www.missionridgeconsulting.com)
