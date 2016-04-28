@@ -48,9 +48,12 @@ X-Api-Key: ****
 ```
 ##User Details
 
-For some calls, like making a patient inactive, you'll need more detail than the basic check call returns. For this situation, you can request full detail for a patient's profile.
+For more detail about a patient account for such actions as making a patient account inactive, you can request full detail of a patient's profile by making a Get request to  v2/admin/patients/onboardDetail.
 
-To use this endpoint, make a get request to  v2/admin/patients/onboardDetail . Include the query string value  email  with the e-mail address you are checking. If a patient is found, extended details are returned for the account associated with the e-mail address. If the patient does not exist, an error message is returned indicating such.
+Within the Get request, include the query string value email, along with the e-mail address. 
+
+If a patient is found, extended details are returned. 
+If the patient does not exist, an error message is returned.
 
 Because this call is more resource intensive, it is highly recommended to only use it when you need the extended detail for your use.
 
