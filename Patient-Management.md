@@ -68,6 +68,25 @@ X-Api-Key: ****
 ####Response (No User)
 
 ```
-"Patient user not found."
+{
+  "data": {
+    "user": {
+      "userId": 25487,
+      "userName": "b80fa755123a46d0ac65acad48d450d3",
+      "email": "patient@example.com",
+      "password": "",
+      "userTypeId": 1,
+      "hospitalId": 131,
+    }
+  }
+}
 ```
+##Creating a Patient
+
+Creating a Patient
+
+For a patient to have a consultation on the VCM system, they must have an account on it. If you have confirmed that the patient isn't in our system, you can create an account for them with the following call.
+
+To create a user, you will need to post a JSON request to `/api/v2/admin/patients` with the following parameters:
+
 [get started](http://www.missionridgeconsulting.com)
