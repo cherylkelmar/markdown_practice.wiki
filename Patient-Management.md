@@ -10,4 +10,17 @@ To use this endpoint, make a get request to `v2/admin/patients`. Include the que
 
 The following is an example of how to check for a patient account with an e-mail address of 'patient@example.com'.
 
+###Request
+
+`
+GET https://sandbox.connectedcare.md/api/v2/admin/patients?email=patient@example.com
+
+X-Developer-Id: ****
+Authorization: Bearer ****
+X-Api-Key: ****
+
+`
+
+
+
 [get started](http://www.missionridgeconsulting.com)
