@@ -12,17 +12,13 @@ The following is an example of how to check for a patient account with an e-mail
 
 ###Request
 
-`
-
+```
 GET https://sandbox.connectedcare.md/api/v2/admin/patients?email=patient@example.com
 
 X-Developer-Id: ****
-
 Authorization: Bearer ****
-
 X-Api-Key: ****
-
-`
+```
 
 
 
