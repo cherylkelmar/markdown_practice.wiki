@@ -4,7 +4,7 @@ API calls for the management of patient information are enumerated below. You ne
 
 Before you begin, verify that the patient information you wish to manage is, or is not, already in the system by making a Get request to `v2/admin/patients`. 
 
-Within the API call, include the query string value, along with the e-mail address. 
+Within the Get request, include the query string value, along with the e-mail address. 
 
 ```
 If your patient does not exist, an error message indicating this fact will be returned.
