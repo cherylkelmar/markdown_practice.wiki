@@ -7,7 +7,7 @@ Before you begin, verify that the patient information you wish to manage is, or 
 Within the Get request, include the query string value, along with the e-mail address. 
 
 ```
-If your patient is found, their profile information is returned.
+If your patient is found, their profile information will be returned.
 If your patient does not exist, an error message indicating this fact will be returned.
 ```
 ###Example:
