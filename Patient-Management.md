@@ -90,5 +90,13 @@ To create a user, you will need to post a JSON request to `/api/v2/admin/patient
 * firstName - (string) The patient's first name
 * lastName - (string) The patient's last (family) name
 • email - (string) The e-mail address for the user. This will be their login
+* dob - (string) An ISO 8601 date representing the patient's date of birth
+* address - (string) The address of the patient
+* countryId - (integer) The ID of the country where the user resides. You can find a list of country IDs with the Utility-Calls#getCountry API call
+* timeZoneId - (integer) The ID of the timezone for the user. You can find a list of timezones with the Utility-Calls#getTz API call
+* mobileNumberWithCountryCode - (string) The user's mobile number (used for SMS appointment reminders)
+* gender - (character) Either M for male or F for female
+* preventSendingInvitation - (boolean) Optional. Set to "true" if you want to supress the patient getting an account creation e-mail from the VCM system. Useful for account creation for SSO purposes. Defaults to "false".
+
 
 [get started](http://www.missionridgeconsulting.com)
