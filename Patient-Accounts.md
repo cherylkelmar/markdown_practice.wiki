@@ -1,8 +1,8 @@
-API calls for the management of patient information are enumerated below. You need to be logged in as a clinician. or as an administrator, to use these calls. Accounts are identified by the login e-mail address. 
+API calls for the management of patient accounts are enumerated below. You need to be logged in as a clinician. or as an administrator, to use these calls. Accounts are identified by the login e-mail address. 
 
-##Access Patient Information with an E-Mail Address
+##Access Patient Accounts with an E-Mail Address
 
-Before you begin, verify that the patient information you wish to manage is, or is not, already in the system by making a Get request to `v2/admin/patients`. 
+Before you begin, verify that the patient account you wish to manage is, or is not, already in the system by making a Get request to `v2/admin/patients`. 
 
 Within the Get request, include the query string value, along with the e-mail address. 
 
@@ -12,7 +12,7 @@ If your patient does not exist, an error message indicating this fact will be re
 ```
 ###Example:
 
-The following is an example of how to check for a patient account with an e-mail address of 'patient@example.com'.
+The following is an example of how to check for a patient account with the e-mail address, 'patient@example.com'.
 
 ####Request
 
