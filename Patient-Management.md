@@ -55,4 +55,19 @@ Because this call is more resource intensive, it is highly recommended to only u
 The following example shows us looking up the details of the patient account for 'patient@example.com'.
 
 *Note:* The response has been shortened from the actual response you will get back for a valid patient.
+
+####Request
+
+```
+GET https://apidocstest.sandbox.connectedcare.md/api/v2/admin/patients/onboardDetail?email=patient@example.com
+
+X-Developer-Id: ****
+Authorization: Bearer ****
+X-Api-Key: ****
+```
+####Response (No User)
+
+```
+"Patient user not found."
+```
 [get started](http://www.missionridgeconsulting.com)
