@@ -1,4 +1,4 @@
-API calls for the management of patient information are enumerated below. You need to be logged in as a clinician. or as an administrator, to use these calls. Please, note that accounts are identified by the login e-mail address. 
+API calls for the management of patient information are enumerated below. You need to be logged in as a clinician. or as an administrator, to use these calls. Accounts are identified by the login e-mail address. 
 
 ##Access Patient Information with an E-Mail Address
 
