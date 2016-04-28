@@ -90,7 +90,7 @@ To create a user, you will need to post a JSON request to `/api/v2/admin/patient
 * firstName - (string) The patient's first name
 * lastName - (string) The patient's last (family) name
 • email - (string) The e-mail address for the user. This will be their login
-* dob - (string) An ISO 8601 date representing the patient's date of birth
+* dob - (string) An [ISO 8601](https://en.wikipedia.org/wiki/ISO_8601) date representing the patient's date of birth
 * address - (string) The address of the patient
 * countryId - (integer) The ID of the country where the user resides. You can find a list of country IDs with the Utility-Calls#getCountry API call
 * timeZoneId - (integer) The ID of the timezone for the user. You can find a list of timezones with the Utility-Calls#getTz API call
