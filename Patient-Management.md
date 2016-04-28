@@ -87,7 +87,7 @@ For a patient to have a consultation on the VCM system, they must have an accoun
 
 To create a user, you will need to post a JSON request to `/api/v2/admin/patients` with the following parameters:
 
-• firstName - (string) The patient's first name
+⋅⋅• firstName - (string) The patient's first name
 • lastName - (string) The patient's last (family) name
 • email - (string) The e-mail address for the user. This will be their login
 
