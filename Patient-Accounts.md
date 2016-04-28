@@ -90,9 +90,12 @@ X-Api-Key: ****
 ```
 ##Creating a Patient
 
-For a patient to have a consultation on the VCM system, they must have an account on it. If you have confirmed that the patient isn't in our system, you can create an account for them with the following call.
+For a patient to have a consultation on the VCM system, they must have an account on it. 
+If you have confirmed that the patient isn't in our system, you can create an account for them with the following call.
 
 To create a user, you will need to post a JSON request to `/api/v2/admin/patients` with the following parameters:
+
+*I STOPPED IN THE LIST:*
 
 * firstName - (string) The patient's first name
 * lastName - (string) The patient's last (family) name
