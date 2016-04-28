@@ -37,4 +37,9 @@ X-Api-Key: ****
   "success": true
 }
 ```
+####Response (No User)
+
+```
+"Patient user not found."
+```
 [get started](http://www.missionridgeconsulting.com)
