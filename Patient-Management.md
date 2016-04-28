@@ -2,4 +2,6 @@ There are many things you can do with patients and the below calls should cover 
 
 ##Checking For Patient By E-Mail Address
 
-If you're ready, go ahead and [get started](http://www.missionridgeconsulting.com)
+Before creating a patient or trying to manipulate a patient, it is very helpful to verify that they aren't already in the system. We identify accounts based on the e-mail address they use for login.
+
+To use this endpoint, make a get request to [get started](http://www.missionridgeconsulting.com)
