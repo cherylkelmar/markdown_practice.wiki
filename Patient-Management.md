@@ -6,7 +6,7 @@ Before creating a patient or trying to manipulate a patient, it is very helpful 
 
 To use this endpoint, make a get request to `v2/admin/patients`. Include the query string value  email  with the e-mail address you are checking. If a patient is found, their basic profile information is returned. If the patient does not exist, an error message is returned indicating such.
 
-##Example
+##Example:
 
 The following is an example of how to check for a patient account with an e-mail address of 'patient@example.com'.
 
