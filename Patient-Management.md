@@ -1,13 +1,16 @@
-SnapMD's API calls for the management of patient information within our system, are enumerated below. Please note, that you need to be logged in as a clinician. or as an administrator, to use these API calls.
+API calls for the management of patient information are enumerated below. You need to be logged in as a clinician. or as an administrator, to use these calls. Please, note that accounts are identified by the login e-mail address. 
 
-##Checking For Patient By E-Mail Address
-
-*Note:* Accounts are identified by the login e-mail address. 
+##Access Patient Information with an E-Mail Address
 
 Before you begin, verify that the patient information you wish to manage is, or is not, already in the system by making a Get request to `v2/admin/patients`. 
 
-Include the query string value  email  with the e-mail address you are checking. If a patient is found, their basic profile information is returned. If the patient does not exist, an error message is returned indicating such.
+Within the API call, include the query string value, along with the e-mail address. 
 
+```
+If your patient does not exist, an error message indicating this fact will be returned.
+If your patient is found, their profile information is returned. 
+
+```
 ###Example:
 
 The following is an example of how to check for a patient account with an e-mail address of 'patient@example.com'.
