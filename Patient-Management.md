@@ -51,4 +51,8 @@ To use this endpoint, make a get request to  v2/admin/patients/onboardDetail . I
 Because this call is more resource intensive, it is highly recommended to only use it when you need the extended detail for your use.
 
 ###Example:
+
+The following example shows us looking up the details of the patient account for 'patient@example.com'.
+
+*Note:* The response has been shortened from the actual response you will get back for a valid patient.
 [get started](http://www.missionridgeconsulting.com)
