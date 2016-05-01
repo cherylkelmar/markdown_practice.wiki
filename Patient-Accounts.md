@@ -1,5 +1,11 @@
 API calls for the management of patient accounts are enumerated below. 
 
+```
+{
+  "message": "The requested resource does not support http method 'GET'."
+}
+```
+
 You need to be logged in as a clinician. or as an administrator, to use these calls. 
 Accounts are identified by the login e-mail address. 
 
