@@ -1,6 +1,6 @@
 API calls for the management of patient accounts are enumerated below. 
 
-```
+```json
 {
   "message": "The requested resource does not support http method 'GET'."
 }
